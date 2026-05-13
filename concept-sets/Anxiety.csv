@@ -1,0 +1,168 @@
+﻿Vocabulary,Concept_Code,Concept_Name
+ICD-10-CM,C80.1,"Malignant (primary) neoplasm, unspecified"
+ICD-10-CM,F06.4,Anxiety disorder due to known physiological condition
+ICD-10-CM,F06.8,Other specified mental disorders due to known physiological condition
+ICD-10-CM,F10.129,"Alcohol abuse with intoxication, unspecified"
+ICD-10-CM,F10.139,"Alcohol abuse with withdrawal, unspecified"
+ICD-10-CM,F10.180,Alcohol abuse with alcohol-induced anxiety disorder
+ICD-10-CM,F10.229,"Alcohol dependence with intoxication, unspecified"
+ICD-10-CM,F10.230,"Alcohol dependence with withdrawal, uncomplicated"
+ICD-10-CM,F10.231,Alcohol dependence with withdrawal delirium
+ICD-10-CM,F10.232,Alcohol dependence with withdrawal with perceptual disturbance
+ICD-10-CM,F10.239,"Alcohol dependence with withdrawal, unspecified"
+ICD-10-CM,F10.280,Alcohol dependence with alcohol-induced anxiety disorder
+ICD-10-CM,F10.929,"Alcohol use, unspecified with intoxication, unspecified"
+ICD-10-CM,F10.930,"Alcohol use, unspecified with withdrawal, uncomplicated"
+ICD-10-CM,F10.931,"Alcohol use, unspecified with withdrawal delirium"
+ICD-10-CM,F10.932,"Alcohol use, unspecified with withdrawal with perceptual disturbance"
+ICD-10-CM,F10.939,"Alcohol use, unspecified with withdrawal, unspecified"
+ICD-10-CM,F10.980,"Alcohol use, unspecified with alcohol-induced anxiety disorder"
+ICD-10-CM,F11.129,"Opioid abuse with intoxication, unspecified"
+ICD-10-CM,F11.13,Opioid abuse with withdrawal
+ICD-10-CM,F11.188,Opioid abuse with other opioid-induced disorder
+ICD-10-CM,F11.229,"Opioid dependence with intoxication, unspecified"
+ICD-10-CM,F11.23,Opioid dependence with withdrawal
+ICD-10-CM,F11.288,Opioid dependence with other opioid-induced disorder
+ICD-10-CM,F11.929,"Opioid use, unspecified with intoxication, unspecified"
+ICD-10-CM,F11.93,"Opioid use, unspecified with withdrawal"
+ICD-10-CM,F11.988,"Opioid use, unspecified with other opioid-induced disorder"
+ICD-10-CM,F12.129,"Cannabis abuse with intoxication, unspecified"
+ICD-10-CM,F12.13,Cannabis abuse with withdrawal
+ICD-10-CM,F12.180,Cannabis abuse with cannabis-induced anxiety disorder
+ICD-10-CM,F12.220,"Cannabis dependence with intoxication, uncomplicated"
+ICD-10-CM,F12.23,Cannabis dependence with withdrawal
+ICD-10-CM,F12.280,Cannabis dependence with cannabis-induced anxiety disorder
+ICD-10-CM,F12.929,"Cannabis use, unspecified with intoxication, unspecified"
+ICD-10-CM,F12.93,"Cannabis use, unspecified with withdrawal"
+ICD-10-CM,F12.980,"Cannabis use, unspecified with anxiety disorder"
+ICD-10-CM,F13.129,"Sedative, hypnotic or anxiolytic abuse with intoxication, unspecified"
+ICD-10-CM,F13.139,"Sedative, hypnotic or anxiolytic abuse with withdrawal, unspecified"
+ICD-10-CM,F13.180,"Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced anxiety disorder"
+ICD-10-CM,F13.229,"Sedative, hypnotic or anxiolytic dependence with intoxication, unspecified"
+ICD-10-CM,F13.230,"Sedative, hypnotic or anxiolytic dependence with withdrawal, uncomplicated"
+ICD-10-CM,F13.231,"Sedative, hypnotic or anxiolytic dependence with withdrawal delirium"
+ICD-10-CM,F13.232,"Sedative, hypnotic or anxiolytic dependence with withdrawal with perceptual disturbance"
+ICD-10-CM,F13.239,"Sedative, hypnotic or anxiolytic dependence with withdrawal, unspecified"
+ICD-10-CM,F13.280,"Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced anxiety disorder"
+ICD-10-CM,F13.929,"Sedative, hypnotic or anxiolytic use, unspecified with intoxication, unspecified"
+ICD-10-CM,F13.939,"Sedative, hypnotic or anxiolytic use, unspecified with withdrawal, unspecified"
+ICD-10-CM,F13.980,"Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced anxiety disorder"
+ICD-10-CM,F14.120,"Cocaine abuse with intoxication, uncomplicated"
+ICD-10-CM,F14.121,Cocaine abuse with intoxication with delirium
+ICD-10-CM,F14.122,Cocaine abuse with intoxication with perceptual disturbance
+ICD-10-CM,F14.129,"Cocaine abuse with intoxication, unspecified"
+ICD-10-CM,F14.13,"Cocaine abuse, unspecified with withdrawal"
+ICD-10-CM,F14.180,Cocaine abuse with cocaine-induced anxiety disorder
+ICD-10-CM,F14.229,"Cocaine dependence with intoxication, unspecified"
+ICD-10-CM,F14.23,Cocaine dependence with withdrawal
+ICD-10-CM,F14.280,Cocaine dependence with cocaine-induced anxiety disorder
+ICD-10-CM,F14.920,"Cocaine use, unspecified with intoxication, uncomplicated"
+ICD-10-CM,F14.921,"Cocaine use, unspecified with intoxication delirium"
+ICD-10-CM,F14.922,"Cocaine use, unspecified with intoxication with perceptual disturbance"
+ICD-10-CM,F14.929,"Cocaine use, unspecified with intoxication, unspecified"
+ICD-10-CM,F14.93,"Cocaine use, unspecified with withdrawal"
+ICD-10-CM,F14.980,"Cocaine use, unspecified with cocaine-induced anxiety disorder"
+ICD-10-CM,F15.120,"Other stimulant abuse with intoxication, uncomplicated"
+ICD-10-CM,F15.121,Other stimulant abuse with intoxication delirium
+ICD-10-CM,F15.122,Other stimulant abuse with intoxication with perceptual disturbance
+ICD-10-CM,F15.129,"Other stimulant abuse with intoxication, unspecified"
+ICD-10-CM,F15.13,Other stimulant abuse with withdrawal
+ICD-10-CM,F15.180,Other stimulant abuse with stimulant-induced anxiety disorder
+ICD-10-CM,F15.229,"Other stimulant dependence with intoxication, unspecified"
+ICD-10-CM,F15.23,Other stimulant dependence with withdrawal
+ICD-10-CM,F15.280,Other stimulant dependence with stimulant-induced anxiety disorder
+ICD-10-CM,F15.90,"Other stimulant use, unspecified, uncomplicated"
+ICD-10-CM,F15.920,"Other stimulant use, unspecified with intoxication, uncomplicated"
+ICD-10-CM,F15.921,"Other stimulant use, unspecified with intoxication delirium"
+ICD-10-CM,F15.922,"Other stimulant use, unspecified with intoxication with perceptual disturbance"
+ICD-10-CM,F15.929,"Other stimulant use, unspecified with intoxication, unspecified"
+ICD-10-CM,F15.93,"Other stimulant use, unspecified with withdrawal"
+ICD-10-CM,F15.980,"Other stimulant use, unspecified with stimulant-induced anxiety disorder"
+ICD-10-CM,F16.122,Hallucinogen abuse with intoxication with perceptual disturbance
+ICD-10-CM,F16.129,"Hallucinogen abuse with intoxication, unspecified"
+ICD-10-CM,F16.180,Hallucinogen abuse with hallucinogen-induced anxiety disorder
+ICD-10-CM,F16.229,"Hallucinogen dependence with intoxication, unspecified"
+ICD-10-CM,F16.280,Hallucinogen dependence with hallucinogen-induced anxiety disorder
+ICD-10-CM,F16.288,Hallucinogen dependence with other hallucinogen-induced disorder
+ICD-10-CM,F16.920,"Hallucinogen use, unspecified with intoxication, uncomplicated"
+ICD-10-CM,F16.921,"Hallucinogen use, unspecified with intoxication with delirium"
+ICD-10-CM,F16.929,"Hallucinogen use, unspecified with intoxication, unspecified"
+ICD-10-CM,F16.980,"Hallucinogen use, unspecified with hallucinogen-induced anxiety disorder"
+ICD-10-CM,F16.983,"Hallucinogen use, unspecified with hallucinogen persisting perception disorder (flashbacks)"
+ICD-10-CM,F16.988,"Hallucinogen use, unspecified with other hallucinogen-induced disorder"
+ICD-10-CM,F18.129,"Inhalant abuse with intoxication, unspecified"
+ICD-10-CM,F18.180,Inhalant abuse with inhalant-induced anxiety disorder
+ICD-10-CM,F18.229,"Inhalant dependence with intoxication, unspecified"
+ICD-10-CM,F18.280,Inhalant dependence with inhalant-induced anxiety disorder
+ICD-10-CM,F18.288,Inhalant dependence with other inhalant-induced disorder
+ICD-10-CM,F18.920,"Inhalant use, unspecified with intoxication, uncomplicated"
+ICD-10-CM,F18.921,"Inhalant use, unspecified with intoxication with delirium"
+ICD-10-CM,F18.929,"Inhalant use, unspecified with intoxication, unspecified"
+ICD-10-CM,F18.980,"Inhalant use, unspecified with inhalant-induced anxiety disorder"
+ICD-10-CM,F18.988,"Inhalant use, unspecified with other inhalant-induced disorder"
+ICD-10-CM,F19.120,"Other psychoactive substance abuse with intoxication, uncomplicated"
+ICD-10-CM,F19.121,Other psychoactive substance abuse with intoxication delirium
+ICD-10-CM,F19.122,Other psychoactive substance abuse with intoxication with perceptual disturbances
+ICD-10-CM,F19.129,"Other psychoactive substance abuse with intoxication, unspecified"
+ICD-10-CM,F19.180,Other psychoactive substance abuse with psychoactive substance-induced anxiety disorder
+ICD-10-CM,F19.239,"Other psychoactive substance dependence with withdrawal, unspecified"
+ICD-10-CM,F19.280,Other psychoactive substance dependence with psychoactive substance-induced anxiety disorder
+ICD-10-CM,F19.920,"Other psychoactive substance use, unspecified with intoxication, uncomplicated"
+ICD-10-CM,F19.921,"Other psychoactive substance use, unspecified with intoxication with delirium"
+ICD-10-CM,F19.922,"Other psychoactive substance use, unspecified with intoxication with perceptual disturbance"
+ICD-10-CM,F19.929,"Other psychoactive substance use, unspecified with intoxication, unspecified"
+ICD-10-CM,F19.939,"Other psychoactive substance use, unspecified with withdrawal, unspecified"
+ICD-10-CM,F19.980,"Other psychoactive substance use, unspecified with psychoactive substance-induced anxiety disorder"
+ICD-10-CM,F19.988,"Other psychoactive substance use, unspecified with other psychoactive substance-induced disorder"
+ICD-10-CM,F23,Brief psychotic disorder
+ICD-10-CM,F32.0,"Major depressive disorder, single episode, mild"
+ICD-10-CM,F32.1,"Major depressive disorder, single episode, moderate"
+ICD-10-CM,F32.2,"Major depressive disorder, single episode, severe without psychotic features"
+ICD-10-CM,F32.A,"Depression, unspecified"
+ICD-10-CM,F33.0,"Major depressive disorder, recurrent, mild"
+ICD-10-CM,F33.1,"Major depressive disorder, recurrent, moderate"
+ICD-10-CM,F33.2,"Major depressive disorder, recurrent severe without psychotic features"
+ICD-10-CM,F33.41,"Major depressive disorder, recurrent, in partial remission"
+ICD-10-CM,F33.42,"Major depressive disorder, recurrent, in full remission"
+ICD-10-CM,F40.0,Agoraphobia
+ICD-10-CM,F40.00,"Agoraphobia, unspecified"
+ICD-10-CM,F40.01,Agoraphobia with panic disorder
+ICD-10-CM,F40.02,Agoraphobia without panic disorder
+ICD-10-CM,F40.1,Social phobias
+ICD-10-CM,F40.10,"Social phobia, unspecified"
+ICD-10-CM,F40.11,"Social phobia, generalized"
+ICD-10-CM,F40.2,Specific (isolated) phobias
+ICD-10-CM,F40.248,Other situational type phobia
+ICD-10-CM,F40.298,Other specified phobia
+ICD-10-CM,F40.8,Other phobic anxiety disorders
+ICD-10-CM,F40.9,"Phobic anxiety disorder, unspecified"
+ICD-10-CM,F41.0,Panic disorder (episodic paroxysmal anxiety)
+ICD-10-CM,F41.1,Generalized anxiety disorder
+ICD-10-CM,F41.3,Other mixed anxiety disorders
+ICD-10-CM,F41.8,Other specified anxiety disorders
+ICD-10-CM,F41.9,"Anxiety disorder, unspecified"
+ICD-10-CM,F43.0,Acute stress reaction
+ICD-10-CM,F43.10,"Post-traumatic stress disorder, unspecified"
+ICD-10-CM,F43.11,"Post-traumatic stress disorder, acute"
+ICD-10-CM,F43.12,"Post-traumatic stress disorder, chronic"
+ICD-10-CM,F43.20,"Adjustment disorder, unspecified"
+ICD-10-CM,F43.23,Adjustment disorder with mixed anxiety and depressed mood
+ICD-10-CM,F43.8,Other reactions to severe stress
+ICD-10-CM,F43.89,Other reactions to severe stress
+ICD-10-CM,F43.9,"Reaction to severe stress, unspecified"
+ICD-10-CM,F45.8,Other somatoform disorders
+ICD-10-CM,F48.8,Other specified nonpsychotic mental disorders
+ICD-10-CM,F51.05,Insomnia due to other mental disorder
+ICD-10-CM,F51.5,Nightmare disorder
+ICD-10-CM,F93.0,Separation anxiety disorder of childhood
+ICD-10-CM,F93.8,Other childhood emotional disorders
+ICD-10-CM,F94.0,Selective mutism
+ICD-10-CM,O08.3,Shock following ectopic and molar pregnancy
+ICD-10-CM,O99.344,Other mental disorders complicating childbirth
+ICD-10-CM,T79.8XXA,"Other early complications of trauma, initial encounter"
+ICD-10-CM,T79.8XXD,"Other early complications of trauma, subsequent encounter"
+ICD-10-CM,T79.8XXS,"Other early complications of trauma, sequela"
+ICD-10-CM,Z56.6,Other physical and mental strain related to work
+ICD-10-CM,Z73.0,Burn-out
+ICD-10-CM,Z86.59,Personal history of other mental and behavioral disorders
+ICD-10-CM,Z91.82,Personal history of military deployment

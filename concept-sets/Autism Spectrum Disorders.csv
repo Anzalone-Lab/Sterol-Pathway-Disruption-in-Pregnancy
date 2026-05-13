@@ -1,0 +1,52 @@
+Vocabulary,Concept_Code,Concept_Name
+ICD-10-CM,F84.0,Autistic disorder
+ICD-10-CM,F84.2,Rett's syndrome
+ICD-10-CM,F84.3,Other childhood disintegrative disorder
+ICD-10-CM,F84.5,Asperger's syndrome
+ICD-10-CM,F84.8,Other pervasive developmental disorders
+ICD-10-CM,F84.9,"Pervasive developmental disorder, unspecified"
+ICD-9-CM,299.01,Residual autistic disorder
+ICD-9-CM,299.10,Heller's syndrome
+ICD-9-CM,299.11,Residual disintegrative psychoses
+ICD-9-CM,299.80,Savantism
+ICD-9-CM,299.81,"Other specified pervasive developmental disorders, residual state"
+ICD-9-CM,299.90,"Unspecified pervasive developmental disorder, current or active state"
+ICD-9-CM,299.91,"Unspecified pervasive developmental disorder, residual state"
+SNOMED CT,191690004,Residual infantile autism (disorder)
+SNOMED CT,191692007,Active disintegrative psychoses (disorder)
+SNOMED CT,191693002,Residual disintegrative psychoses (disorder)
+SNOMED CT,231536004,Atypical autism (disorder)
+SNOMED CT,23560001,Asperger's disorder (disorder)
+SNOMED CT,35919005,Pervasive developmental disorder (disorder)
+SNOMED CT,373618009,Autistic spectrum disorder with isolated skills (disorder)
+SNOMED CT,39951000119105,Pervasive developmental disorder of residual state (disorder)
+SNOMED CT,408857007,Infantile autism (disorder)
+SNOMED CT,432091002,Savant syndrome (disorder)
+SNOMED CT,43614003,Autistic disorder of childhood onset (disorder)
+SNOMED CT,68618008,Rett syndrome (disorder)
+SNOMED CT,702732007,High-functioning autism (disorder)
+SNOMED CT,708037001,Residual Asperger's disorder (disorder)
+SNOMED CT,718393002,Atypical Rett syndrome (disorder)
+SNOMED CT,71961003,Childhood disintegrative disorder (disorder)
+SNOMED CT,770790004,Developmental delay with autism spectrum disorder and gait instability (disorder)
+SNOMED CT,771448004,Autism epilepsy syndrome due to branched chain ketoacid dehydrogenase kinase deficiency (disorder)
+SNOMED CT,771512003,Autism spectrum disorder due to AUTS2 activator of transcription and developmental regulator deficiency (disorder)
+SNOMED CT,870260008,Pervasive developmental disorder with marked impairment of functional language with loss of previously acquired skills (disorder)
+SNOMED CT,870261007,Pervasive developmental disorder with marked impairment of functional language without loss of previously acquired skills (disorder)
+SNOMED CT,870262000,Pervasive developmental disorder with disorder of intellectual development without loss of previously acquired skills (disorder)
+SNOMED CT,870263005,Pervasive developmental disorder with impairment of functional language (disorder)
+SNOMED CT,870264004,Pervasive developmental disorder with disorder of intellectual development and pervasive impairment of functional language without loss of previously acquired skills (disorder)
+SNOMED CT,870265003,Pervasive developmental disorder with disorder of intellectual development with loss of previously acquired skills (disorder)
+SNOMED CT,870266002,Pervasive developmental disorder with disorder of intellectual development and marked impairment of functional language with loss of previously acquired skills (disorder)
+SNOMED CT,870267006,Pervasive developmental disorder with disorder of intellectual development and marked impairment of functional language without loss of previously acquired skills (disorder)
+SNOMED CT,870268001,Pervasive developmental disorder with disorder of intellectual development and complete impairment of functional language without loss of previously acquired skills (disorder)
+SNOMED CT,870269009,Pervasive developmental disorder with disorder of intellectual development and abscence of functional language with loss of previously acquired skills (disorder)
+SNOMED CT,870270005,Pervasive developmental disorder with disorder of intellectual development and complete impairment of functional language with loss of previously acquired skills (disorder)
+SNOMED CT,870280009,Pervasive developmental disorder with severe impairment of functional language with loss of previously acquired skills (disorder)
+SNOMED CT,870282001,Pervasive developmental disorder with severe impairment of functional language without loss of previously acquired skills (disorder)
+SNOMED CT,870303005,Pervasive developmental disorder with complete impairment of functional language with loss of previously acquired skills (disorder)
+SNOMED CT,870304004,Pervasive developmental disorder with complete impairment of functional language without loss of previously acquired skills (disorder)
+SNOMED CT,870305003,Pervasive developmental disorder with cognitive developmental delay and marked impairment of functional language (disorder)
+SNOMED CT,870306002,Pervasive developmental disorder with complete impairment of functional language (disorder)
+SNOMED CT,870307006,Pervasive developmental disorder with abscence of functional language (disorder)
+SNOMED CT,870308001,Pervasive developmental disorder with cognitive developmental delay and complete impairment of functional language (disorder)

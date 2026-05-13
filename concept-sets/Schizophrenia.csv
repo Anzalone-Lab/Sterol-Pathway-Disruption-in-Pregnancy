@@ -1,0 +1,11 @@
+﻿Vocabulary,Concept_Code,Concept_Name
+ICD-10-CM,F20,Schizophrenia
+ICD-10-CM,F20.0,Paranoid schizophrenia
+ICD-10-CM,F20.1,Disorganized schizophrenia
+ICD-10-CM,F20.2,Catatonic schizophrenia
+ICD-10-CM,F20.3,Undifferentiated schizophrenia
+ICD-10-CM,F20.5,Residual schizophrenia
+ICD-10-CM,F20.8,Other schizophrenia
+ICD-10-CM,F20.81,Schizophreniform disorder
+ICD-10-CM,F20.89,Other schizophrenia
+ICD-10-CM,F20.9,"Schizophrenia, unspecified"

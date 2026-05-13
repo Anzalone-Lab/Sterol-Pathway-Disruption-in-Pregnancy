@@ -1,0 +1,117 @@
+﻿Vocabulary,Concept_Code,Concept_Name
+ICD-10-CM,E10,Type 1 diabetes mellitus
+ICD-10-CM,E10.1,Type 1 diabetes mellitus with ketoacidosis
+ICD-10-CM,E10.10,Type 1 diabetes mellitus with ketoacidosis without coma
+ICD-10-CM,E10.11,Type 1 diabetes mellitus with ketoacidosis with coma
+ICD-10-CM,E10.2,Type 1 diabetes mellitus with kidney complications
+ICD-10-CM,E10.21,Type 1 diabetes mellitus with diabetic nephropathy
+ICD-10-CM,E10.22,Type 1 diabetes mellitus with diabetic chronic kidney disease
+ICD-10-CM,E10.29,Type 1 diabetes mellitus with other diabetic kidney complication
+ICD-10-CM,E10.3,Type 1 diabetes mellitus with ophthalmic complications
+ICD-10-CM,E10.31,Type 1 diabetes mellitus with unspecified diabetic retinopathy
+ICD-10-CM,E10.311,Type 1 diabetes mellitus with unspecified diabetic retinopathy with macular edema
+ICD-10-CM,E10.319,Type 1 diabetes mellitus with unspecified diabetic retinopathy without macular edema
+ICD-10-CM,E10.32,Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy
+ICD-10-CM,E10.321,Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema
+ICD-10-CM,E10.3211,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye"
+ICD-10-CM,E10.3212,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye"
+ICD-10-CM,E10.3213,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral"
+ICD-10-CM,E10.3219,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+ICD-10-CM,E10.329,Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema
+ICD-10-CM,E10.3291,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye"
+ICD-10-CM,E10.3292,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye"
+ICD-10-CM,E10.3293,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral"
+ICD-10-CM,E10.3299,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+ICD-10-CM,E10.33,Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy
+ICD-10-CM,E10.331,Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema
+ICD-10-CM,E10.3311,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye"
+ICD-10-CM,E10.3312,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye"
+ICD-10-CM,E10.3313,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral"
+ICD-10-CM,E10.3319,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+ICD-10-CM,E10.339,Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema
+ICD-10-CM,E10.3391,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye"
+ICD-10-CM,E10.3392,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye"
+ICD-10-CM,E10.3393,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral"
+ICD-10-CM,E10.3399,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+ICD-10-CM,E10.34,Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy
+ICD-10-CM,E10.341,Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema
+ICD-10-CM,E10.3411,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye"
+ICD-10-CM,E10.3412,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye"
+ICD-10-CM,E10.3413,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral"
+ICD-10-CM,E10.3419,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+ICD-10-CM,E10.349,Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema
+ICD-10-CM,E10.3491,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye"
+ICD-10-CM,E10.3492,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye"
+ICD-10-CM,E10.3493,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral"
+ICD-10-CM,E10.3499,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+ICD-10-CM,E10.35,Type 1 diabetes mellitus with proliferative diabetic retinopathy
+ICD-10-CM,E10.351,Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema
+ICD-10-CM,E10.3511,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye"
+ICD-10-CM,E10.3512,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye"
+ICD-10-CM,E10.3513,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral"
+ICD-10-CM,E10.3519,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye"
+ICD-10-CM,E10.352,Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula
+ICD-10-CM,E10.3521,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye"
+ICD-10-CM,E10.3522,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye"
+ICD-10-CM,E10.3523,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral"
+ICD-10-CM,E10.3529,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye"
+ICD-10-CM,E10.353,Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula
+ICD-10-CM,E10.3531,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye"
+ICD-10-CM,E10.3532,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye"
+ICD-10-CM,E10.3533,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral"
+ICD-10-CM,E10.3539,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye"
+ICD-10-CM,E10.354,Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment
+ICD-10-CM,E10.3541,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye"
+ICD-10-CM,E10.3542,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye"
+ICD-10-CM,E10.3543,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral"
+ICD-10-CM,E10.3549,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye"
+ICD-10-CM,E10.355,Type 1 diabetes mellitus with stable proliferative diabetic retinopathy
+ICD-10-CM,E10.3551,"Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, right eye"
+ICD-10-CM,E10.3552,"Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, left eye"
+ICD-10-CM,E10.3553,"Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, bilateral"
+ICD-10-CM,E10.3559,"Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye"
+ICD-10-CM,E10.359,Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema
+ICD-10-CM,E10.3591,"Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye"
+ICD-10-CM,E10.3592,"Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye"
+ICD-10-CM,E10.3593,"Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral"
+ICD-10-CM,E10.3599,"Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye"
+ICD-10-CM,E10.36,Type 1 diabetes mellitus with diabetic cataract
+ICD-10-CM,E10.37,"Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment"
+ICD-10-CM,E10.37X1,"Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, right eye"
+ICD-10-CM,E10.37X2,"Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, left eye"
+ICD-10-CM,E10.37X3,"Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral"
+ICD-10-CM,E10.37X9,"Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye"
+ICD-10-CM,E10.39,Type 1 diabetes mellitus with other diabetic ophthalmic complication
+ICD-10-CM,E10.4,Type 1 diabetes mellitus with neurological complications
+ICD-10-CM,E10.40,"Type 1 diabetes mellitus with diabetic neuropathy, unspecified"
+ICD-10-CM,E10.41,Type 1 diabetes mellitus with diabetic mononeuropathy
+ICD-10-CM,E10.42,Type 1 diabetes mellitus with diabetic polyneuropathy
+ICD-10-CM,E10.43,Type 1 diabetes mellitus with diabetic autonomic (poly)neuropathy
+ICD-10-CM,E10.44,Type 1 diabetes mellitus with diabetic amyotrophy
+ICD-10-CM,E10.49,Type 1 diabetes mellitus with other diabetic neurological complication
+ICD-10-CM,E10.5,Type 1 diabetes mellitus with circulatory complications
+ICD-10-CM,E10.51,Type 1 diabetes mellitus with diabetic peripheral angiopathy without gangrene
+ICD-10-CM,E10.52,Type 1 diabetes mellitus with diabetic peripheral angiopathy with gangrene
+ICD-10-CM,E10.59,Type 1 diabetes mellitus with other circulatory complications
+ICD-10-CM,E10.6,Type 1 diabetes mellitus with other specified complications
+ICD-10-CM,E10.61,Type 1 diabetes mellitus with diabetic arthropathy
+ICD-10-CM,E10.610,Type 1 diabetes mellitus with diabetic neuropathic arthropathy
+ICD-10-CM,E10.618,Type 1 diabetes mellitus with other diabetic arthropathy
+ICD-10-CM,E10.62,Type 1 diabetes mellitus with skin complications
+ICD-10-CM,E10.620,Type 1 diabetes mellitus with diabetic dermatitis
+ICD-10-CM,E10.621,Type 1 diabetes mellitus with foot ulcer
+ICD-10-CM,E10.622,Type 1 diabetes mellitus with other skin ulcer
+ICD-10-CM,E10.628,Type 1 diabetes mellitus with other skin complications
+ICD-10-CM,E10.63,Type 1 diabetes mellitus with oral complications
+ICD-10-CM,E10.630,Type 1 diabetes mellitus with periodontal disease
+ICD-10-CM,E10.638,Type 1 diabetes mellitus with other oral complications
+ICD-10-CM,E10.64,Type 1 diabetes mellitus with hypoglycemia
+ICD-10-CM,E10.641,Type 1 diabetes mellitus with hypoglycemia with coma
+ICD-10-CM,E10.649,Type 1 diabetes mellitus with hypoglycemia without coma
+ICD-10-CM,E10.65,Type 1 diabetes mellitus with hyperglycemia
+ICD-10-CM,E10.69,Type 1 diabetes mellitus with other specified complication
+ICD-10-CM,E10.8,Type 1 diabetes mellitus with unspecified complications
+ICD-10-CM,E10.9,Type 1 diabetes mellitus without complications
+ICD-10-CM,E10.A0,"Type 1 diabetes mellitus, presymptomatic, unspecified"
+ICD-10-CM,E10.A1,"Type 1 diabetes mellitus, presymptomatic, stage 1"
+ICD-10-CM,E10.A2,"Type 1 diabetes mellitus, presymptomatic, stage 2"

@@ -1,0 +1,9 @@
+﻿Vocabulary,Concept_Code,Concept_Name
+ICD-10-CM,O15,Eclampsia
+ICD-10-CM,O15.0,Eclampsia complicating pregnancy
+ICD-10-CM,O15.00,"Eclampsia complicating pregnancy, unspecified trimester"
+ICD-10-CM,O15.02,"Eclampsia complicating pregnancy, second trimester"
+ICD-10-CM,O15.03,"Eclampsia complicating pregnancy, third trimester"
+ICD-10-CM,O15.1,Eclampsia complicating labor
+ICD-10-CM,O15.2,Eclampsia complicating the puerperium
+ICD-10-CM,O15.9,"Eclampsia, unspecified as to time period"

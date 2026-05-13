@@ -1,0 +1,33 @@
+﻿Vocabulary,Concept_Code,Concept_Name
+ICD-10-CM,F06.1,Catatonic disorder due to known physiological condition
+ICD-10-CM,F31.81,Bipolar II disorder
+ICD-10-CM,F32,"Major depressive disorder, single episode"
+ICD-10-CM,F32.0,"Major depressive disorder, single episode, mild"
+ICD-10-CM,F32.1,"Major depressive disorder, single episode, moderate"
+ICD-10-CM,F32.2,"Major depressive disorder, single episode, severe without psychotic features"
+ICD-10-CM,F32.3,"Major depressive disorder, single episode, severe with psychotic features"
+ICD-10-CM,F32.4,"Major depressive disorder, single episode, in partial remission"
+ICD-10-CM,F32.5,"Major depressive disorder, single episode, in full remission"
+ICD-10-CM,F32.9,"Major depressive disorder, single episode, unspecified"
+ICD-10-CM,F32.A,"Depression, unspecified"
+ICD-10-CM,F33,"Major depressive disorder, recurrent"
+ICD-10-CM,F33.0,"Major depressive disorder, recurrent, mild"
+ICD-10-CM,F33.1,"Major depressive disorder, recurrent, moderate"
+ICD-10-CM,F33.2,"Major depressive disorder, recurrent severe without psychotic features"
+ICD-10-CM,F33.3,"Major depressive disorder, recurrent, severe with psychotic symptoms"
+ICD-10-CM,F33.4,"Major depressive disorder, recurrent, in remission"
+ICD-10-CM,F33.40,"Major depressive disorder, recurrent, in remission, unspecified"
+ICD-10-CM,F33.41,"Major depressive disorder, recurrent, in partial remission"
+ICD-10-CM,F33.42,"Major depressive disorder, recurrent, in full remission"
+ICD-10-CM,F33.9,"Major depressive disorder, recurrent, unspecified"
+ICD-10-CM,F34.1,Dysthymic disorder
+ICD-10-CM,F41.8,Other specified anxiety disorders
+ICD-10-CM,F41.9,"Anxiety disorder, unspecified"
+ICD-10-CM,F53.0,Postpartum depression
+ICD-10-CM,IMO0002,Reserved for concepts with insufficient information to code with codable children
+ICD-10-CM,O99.340,"Other mental disorders complicating pregnancy, unspecified trimester"
+ICD-10-CM,O99.341,"Other mental disorders complicating pregnancy, first trimester"
+ICD-10-CM,O99.342,"Other mental disorders complicating pregnancy, second trimester"
+ICD-10-CM,O99.343,"Other mental disorders complicating pregnancy, third trimester"
+ICD-10-CM,O99.344,Other mental disorders complicating childbirth
+ICD-10-CM,O99.345,Other mental disorders complicating the puerperium

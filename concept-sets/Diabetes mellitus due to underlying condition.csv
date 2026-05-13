@@ -1,0 +1,117 @@
+﻿Vocabulary,Concept_Code,Concept_Name
+ICD-10-CM,E08,Diabetes mellitus due to underlying condition
+ICD-10-CM,E08.0,Diabetes mellitus due to underlying condition with hyperosmolarity
+ICD-10-CM,E08.00,Diabetes mellitus due to underlying condition with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC)
+ICD-10-CM,E08.01,Diabetes mellitus due to underlying condition with hyperosmolarity with coma
+ICD-10-CM,E08.1,Diabetes mellitus due to underlying condition with ketoacidosis
+ICD-10-CM,E08.10,Diabetes mellitus due to underlying condition with ketoacidosis without coma
+ICD-10-CM,E08.11,Diabetes mellitus due to underlying condition with ketoacidosis with coma
+ICD-10-CM,E08.2,Diabetes mellitus due to underlying condition with kidney complications
+ICD-10-CM,E08.21,Diabetes mellitus due to underlying condition with diabetic nephropathy
+ICD-10-CM,E08.22,Diabetes mellitus due to underlying condition with diabetic chronic kidney disease
+ICD-10-CM,E08.29,Diabetes mellitus due to underlying condition with other diabetic kidney complication
+ICD-10-CM,E08.3,Diabetes mellitus due to underlying condition with ophthalmic complications
+ICD-10-CM,E08.31,Diabetes mellitus due to underlying condition with unspecified diabetic retinopathy
+ICD-10-CM,E08.311,Diabetes mellitus due to underlying condition with unspecified diabetic retinopathy with macular edema
+ICD-10-CM,E08.319,Diabetes mellitus due to underlying condition with unspecified diabetic retinopathy without macular edema
+ICD-10-CM,E08.32,Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy
+ICD-10-CM,E08.321,Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular edema
+ICD-10-CM,E08.3211,"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular edema, right eye"
+ICD-10-CM,E08.3212,"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular edema, left eye"
+ICD-10-CM,E08.3213,"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular edema, bilateral"
+ICD-10-CM,E08.3219,"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+ICD-10-CM,E08.329,Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular edema
+ICD-10-CM,E08.3291,"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular edema, right eye"
+ICD-10-CM,E08.3292,"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular edema, left eye"
+ICD-10-CM,E08.3293,"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular edema, bilateral"
+ICD-10-CM,E08.3299,"Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+ICD-10-CM,E08.33,Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy
+ICD-10-CM,E08.331,Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular edema
+ICD-10-CM,E08.3311,"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular edema, right eye"
+ICD-10-CM,E08.3312,"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular edema, left eye"
+ICD-10-CM,E08.3313,"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular edema, bilateral"
+ICD-10-CM,E08.3319,"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+ICD-10-CM,E08.339,Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular edema
+ICD-10-CM,E08.3391,"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular edema, right eye"
+ICD-10-CM,E08.3392,"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular edema, left eye"
+ICD-10-CM,E08.3393,"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular edema, bilateral"
+ICD-10-CM,E08.3399,"Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+ICD-10-CM,E08.34,Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy
+ICD-10-CM,E08.341,Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular edema
+ICD-10-CM,E08.3411,"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular edema, right eye"
+ICD-10-CM,E08.3412,"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular edema, left eye"
+ICD-10-CM,E08.3413,"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular edema, bilateral"
+ICD-10-CM,E08.3419,"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye"
+ICD-10-CM,E08.349,Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular edema
+ICD-10-CM,E08.3491,"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular edema, right eye"
+ICD-10-CM,E08.3492,"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular edema, left eye"
+ICD-10-CM,E08.3493,"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular edema, bilateral"
+ICD-10-CM,E08.3499,"Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye"
+ICD-10-CM,E08.35,Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy
+ICD-10-CM,E08.351,Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema
+ICD-10-CM,E08.3511,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, right eye"
+ICD-10-CM,E08.3512,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, left eye"
+ICD-10-CM,E08.3513,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, bilateral"
+ICD-10-CM,E08.3519,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, unspecified eye"
+ICD-10-CM,E08.352,Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment involving the macula
+ICD-10-CM,E08.3521,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye"
+ICD-10-CM,E08.3522,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye"
+ICD-10-CM,E08.3523,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral"
+ICD-10-CM,E08.3529,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye"
+ICD-10-CM,E08.353,Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment not involving the macula
+ICD-10-CM,E08.3531,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye"
+ICD-10-CM,E08.3532,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye"
+ICD-10-CM,E08.3533,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral"
+ICD-10-CM,E08.3539,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye"
+ICD-10-CM,E08.354,Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment
+ICD-10-CM,E08.3541,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye"
+ICD-10-CM,E08.3542,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye"
+ICD-10-CM,E08.3543,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral"
+ICD-10-CM,E08.3549,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye"
+ICD-10-CM,E08.355,Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy
+ICD-10-CM,E08.3551,"Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, right eye"
+ICD-10-CM,E08.3552,"Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, left eye"
+ICD-10-CM,E08.3553,"Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, bilateral"
+ICD-10-CM,E08.3559,"Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, unspecified eye"
+ICD-10-CM,E08.359,Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema
+ICD-10-CM,E08.3591,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema, right eye"
+ICD-10-CM,E08.3592,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema, left eye"
+ICD-10-CM,E08.3593,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema, bilateral"
+ICD-10-CM,E08.3599,"Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema, unspecified eye"
+ICD-10-CM,E08.36,Diabetes mellitus due to underlying condition with diabetic cataract
+ICD-10-CM,E08.37,"Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment"
+ICD-10-CM,E08.37X1,"Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, right eye"
+ICD-10-CM,E08.37X2,"Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, left eye"
+ICD-10-CM,E08.37X3,"Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, bilateral"
+ICD-10-CM,E08.37X9,"Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, unspecified eye"
+ICD-10-CM,E08.39,Diabetes mellitus due to underlying condition with other diabetic ophthalmic complication
+ICD-10-CM,E08.4,Diabetes mellitus due to underlying condition with neurological complications
+ICD-10-CM,E08.40,"Diabetes mellitus due to underlying condition with diabetic neuropathy, unspecified"
+ICD-10-CM,E08.41,Diabetes mellitus due to underlying condition with diabetic mononeuropathy
+ICD-10-CM,E08.42,Diabetes mellitus due to underlying condition with diabetic polyneuropathy
+ICD-10-CM,E08.43,Diabetes mellitus due to underlying condition with diabetic autonomic (poly)neuropathy
+ICD-10-CM,E08.44,Diabetes mellitus due to underlying condition with diabetic amyotrophy
+ICD-10-CM,E08.49,Diabetes mellitus due to underlying condition with other diabetic neurological complication
+ICD-10-CM,E08.5,Diabetes mellitus due to underlying condition with circulatory complications
+ICD-10-CM,E08.51,Diabetes mellitus due to underlying condition with diabetic peripheral angiopathy without gangrene
+ICD-10-CM,E08.52,Diabetes mellitus due to underlying condition with diabetic peripheral angiopathy with gangrene
+ICD-10-CM,E08.59,Diabetes mellitus due to underlying condition with other circulatory complications
+ICD-10-CM,E08.6,Diabetes mellitus due to underlying condition with other specified complications
+ICD-10-CM,E08.61,Diabetes mellitus due to underlying condition with diabetic arthropathy
+ICD-10-CM,E08.610,Diabetes mellitus due to underlying condition with diabetic neuropathic arthropathy
+ICD-10-CM,E08.618,Diabetes mellitus due to underlying condition with other diabetic arthropathy
+ICD-10-CM,E08.62,Diabetes mellitus due to underlying condition with skin complications
+ICD-10-CM,E08.620,Diabetes mellitus due to underlying condition with diabetic dermatitis
+ICD-10-CM,E08.621,Diabetes mellitus due to underlying condition with foot ulcer
+ICD-10-CM,E08.622,Diabetes mellitus due to underlying condition with other skin ulcer
+ICD-10-CM,E08.628,Diabetes mellitus due to underlying condition with other skin complications
+ICD-10-CM,E08.63,Diabetes mellitus due to underlying condition with oral complications
+ICD-10-CM,E08.630,Diabetes mellitus due to underlying condition with periodontal disease
+ICD-10-CM,E08.638,Diabetes mellitus due to underlying condition with other oral complications
+ICD-10-CM,E08.64,Diabetes mellitus due to underlying condition with hypoglycemia
+ICD-10-CM,E08.641,Diabetes mellitus due to underlying condition with hypoglycemia with coma
+ICD-10-CM,E08.649,Diabetes mellitus due to underlying condition with hypoglycemia without coma
+ICD-10-CM,E08.65,Diabetes mellitus due to underlying condition with hyperglycemia
+ICD-10-CM,E08.69,Diabetes mellitus due to underlying condition with other specified complication
+ICD-10-CM,E08.8,Diabetes mellitus due to underlying condition with unspecified complications
+ICD-10-CM,E08.9,Diabetes mellitus due to underlying condition without complications

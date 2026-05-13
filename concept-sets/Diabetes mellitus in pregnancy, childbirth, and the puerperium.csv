@@ -1,0 +1,58 @@
+﻿Vocabulary,Concept_Code,Concept_Name
+ICD-10-CM,O24,"Diabetes mellitus in pregnancy, childbirth, and the puerperium"
+ICD-10-CM,O24.0,"Pre-existing type 1 diabetes mellitus, in pregnancy, childbirth and the puerperium"
+ICD-10-CM,O24.01,"Pre-existing type 1 diabetes mellitus, in pregnancy"
+ICD-10-CM,O24.011,"Pre-existing type 1 diabetes mellitus, in pregnancy, first trimester"
+ICD-10-CM,O24.012,"Pre-existing type 1 diabetes mellitus, in pregnancy, second trimester"
+ICD-10-CM,O24.013,"Pre-existing type 1 diabetes mellitus, in pregnancy, third trimester"
+ICD-10-CM,O24.019,"Pre-existing type 1 diabetes mellitus, in pregnancy, unspecified trimester"
+ICD-10-CM,O24.02,"Pre-existing type 1 diabetes mellitus, in childbirth"
+ICD-10-CM,O24.03,"Pre-existing type 1 diabetes mellitus, in the puerperium"
+ICD-10-CM,O24.1,"Pre-existing type 2 diabetes mellitus, in pregnancy, childbirth and the puerperium"
+ICD-10-CM,O24.11,"Pre-existing type 2 diabetes mellitus, in pregnancy"
+ICD-10-CM,O24.111,"Pre-existing type 2 diabetes mellitus, in pregnancy, first trimester"
+ICD-10-CM,O24.112,"Pre-existing type 2 diabetes mellitus, in pregnancy, second trimester"
+ICD-10-CM,O24.113,"Pre-existing type 2 diabetes mellitus, in pregnancy, third trimester"
+ICD-10-CM,O24.119,"Pre-existing type 2 diabetes mellitus, in pregnancy, unspecified trimester"
+ICD-10-CM,O24.12,"Pre-existing type 2 diabetes mellitus, in childbirth"
+ICD-10-CM,O24.13,"Pre-existing type 2 diabetes mellitus, in the puerperium"
+ICD-10-CM,O24.3,"Unspecified pre-existing diabetes mellitus in pregnancy, childbirth and the puerperium"
+ICD-10-CM,O24.31,Unspecified pre-existing diabetes mellitus in pregnancy
+ICD-10-CM,O24.311,"Unspecified pre-existing diabetes mellitus in pregnancy, first trimester"
+ICD-10-CM,O24.312,"Unspecified pre-existing diabetes mellitus in pregnancy, second trimester"
+ICD-10-CM,O24.313,"Unspecified pre-existing diabetes mellitus in pregnancy, third trimester"
+ICD-10-CM,O24.319,"Unspecified pre-existing diabetes mellitus in pregnancy, unspecified trimester"
+ICD-10-CM,O24.32,Unspecified pre-existing diabetes mellitus in childbirth
+ICD-10-CM,O24.33,Unspecified pre-existing diabetes mellitus in the puerperium
+ICD-10-CM,O24.4,Gestational diabetes mellitus
+ICD-10-CM,O24.41,Gestational diabetes mellitus in pregnancy
+ICD-10-CM,O24.410,"Gestational diabetes mellitus in pregnancy, diet controlled"
+ICD-10-CM,O24.414,"Gestational diabetes mellitus in pregnancy, insulin controlled"
+ICD-10-CM,O24.415,"Gestational diabetes mellitus in pregnancy, controlled by oral hypoglycemic drugs"
+ICD-10-CM,O24.419,"Gestational diabetes mellitus in pregnancy, unspecified control"
+ICD-10-CM,O24.42,Gestational diabetes mellitus in childbirth
+ICD-10-CM,O24.420,"Gestational diabetes mellitus in childbirth, diet controlled"
+ICD-10-CM,O24.424,"Gestational diabetes mellitus in childbirth, insulin controlled"
+ICD-10-CM,O24.425,"Gestational diabetes mellitus in childbirth, controlled by oral hypoglycemic drugs"
+ICD-10-CM,O24.429,"Gestational diabetes mellitus in childbirth, unspecified control"
+ICD-10-CM,O24.43,Gestational diabetes mellitus in the puerperium
+ICD-10-CM,O24.430,"Gestational diabetes mellitus in the puerperium, diet controlled"
+ICD-10-CM,O24.434,"Gestational diabetes mellitus in the puerperium, insulin controlled"
+ICD-10-CM,O24.435,"Gestational diabetes mellitus in puerperium, controlled by oral hypoglycemic drugs"
+ICD-10-CM,O24.439,"Gestational diabetes mellitus in the puerperium, unspecified control"
+ICD-10-CM,O24.8,"Other pre-existing diabetes mellitus in pregnancy, childbirth, and the puerperium"
+ICD-10-CM,O24.81,Other pre-existing diabetes mellitus in pregnancy
+ICD-10-CM,O24.811,"Other pre-existing diabetes mellitus in pregnancy, first trimester"
+ICD-10-CM,O24.812,"Other pre-existing diabetes mellitus in pregnancy, second trimester"
+ICD-10-CM,O24.813,"Other pre-existing diabetes mellitus in pregnancy, third trimester"
+ICD-10-CM,O24.819,"Other pre-existing diabetes mellitus in pregnancy, unspecified trimester"
+ICD-10-CM,O24.82,Other pre-existing diabetes mellitus in childbirth
+ICD-10-CM,O24.83,Other pre-existing diabetes mellitus in the puerperium
+ICD-10-CM,O24.9,"Unspecified diabetes mellitus in pregnancy, childbirth and the puerperium"
+ICD-10-CM,O24.91,Unspecified diabetes mellitus in pregnancy
+ICD-10-CM,O24.911,"Unspecified diabetes mellitus in pregnancy, first trimester"
+ICD-10-CM,O24.912,"Unspecified diabetes mellitus in pregnancy, second trimester"
+ICD-10-CM,O24.913,"Unspecified diabetes mellitus in pregnancy, third trimester"
+ICD-10-CM,O24.919,"Unspecified diabetes mellitus in pregnancy, unspecified trimester"
+ICD-10-CM,O24.92,Unspecified diabetes mellitus in childbirth
+ICD-10-CM,O24.93,Unspecified diabetes mellitus in the puerperium
